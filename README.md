@@ -34,14 +34,14 @@ Languages and technologies I've worked with across my projects and coursework:
 | --- | --- |
 | Programming Languages | Python, Rust, TypeScript, JavaScript, C, C#, Java |
 | Web Development | HTML, CSS, React, Vite, Three.js |
-| Backend & APIs | FastAPI, Flask, Starlette, Node.js, REST APIs, WebSockets |
+| Backend & APIs | FastAPI, Flask, Spring, Node.js, REST APIs, WebSockets |
 | Mobile Development | React Native, Expo |
 | Desktop Development | Tauri, Electron |
-| AI & Machine Learning | PyTorch, Hugging Face, Transformers, NumPy, scikit-learn, ONNX |
-| Databases & Storage | SQLite, Redis |
+| AI & Machine Learning | PyTorch, Hugging Face, Transformers, NumPy, scikit-learn, ONNX, Vector-based RAG |
+| Databases & Storage | SQLite, Redis, MongoDB |
 | Development & Deployment | Git, GitHub Actions, Docker, Docker Compose, Linux, Nginx |
 | Testing & Code Quality | pytest, Ruff, Pyright, ESLint |
 
 ## Connect
 
-[**Kaiwen Technologies**](https://github.com/kaiwen-technologies) · [Portfolio project](https://github.com/ImtheKaiwen/portfolio) · [All repositories](https://github.com/ImtheKaiwen?tab=repositories)
+[**Kaiwen Technologies**](https://github.com/kaiwen-technologies) · [All repositories](https://github.com/ImtheKaiwen?tab=repositories)
