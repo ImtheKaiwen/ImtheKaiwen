@@ -2,24 +2,34 @@
 
 **Software engineering student building AI systems, developer tools, and local-first applications.**
 
-I work across Python and TypeScript, from backend architecture and machine learning to desktop applications and user interfaces. Through **Kaiwen**, I'm building modular tools that can be reused across projects.
+I work on AI infrastructure, backend systems, and desktop software, with a focus on modular architecture, practical developer experiences, and reliable engineering.
 
-### Selected work
+I'm building [**Kaiwen Technologies**](https://github.com/kaiwen-technologies), the organization where I'm consolidating my core projects and future product development.
+
+## AI Infrastructure
 
 | Project | Focus |
 | --- | --- |
-| [Kaiwen Agent](https://github.com/ImtheKaiwen/kaiwen-agent) | Provider-neutral agent runtime and integration tools. |
-| [Kaiwen Design](https://github.com/ImtheKaiwen/kaiwen-design) | React design system with reusable components, tokens, and motion patterns. |
-| [PixelPath](https://github.com/ImtheKaiwen/pixelpath) | Local-first desktop tool for turning voxel models into 3D-printable assembly parts. |
-| [Kaiwen Starter](https://github.com/ImtheKaiwen/kaiwen-starter) | Desktop workspace for finding projects and generating consistent project starters. |
-| [Kaiwen Live](https://github.com/ImtheKaiwen/kaiwen-live) | Early-stage real-time, speech-native AI assistant. |
-| [Kaiwen Forge](https://github.com/ImtheKaiwen/kaiwen-forge) | Early-stage toolkit for model experimentation, training, and evaluation. |
+| [Kaiwen Agent](https://github.com/kaiwen-technologies/kaiwen-agent) | Provider-neutral agent runtime, integration tools, and UI protocols. |
+| [Kaiwen Memory](https://github.com/ImtheKaiwen/kaiwen-memory) | Local-first, version-controlled knowledge and memory infrastructure for AI agents. |
+| [Kaiwen Gateway](https://github.com/ImtheKaiwen/kaiwen-gateway) | Modular communication infrastructure for real-time AI applications. |
 
-### Currently exploring
+## Developer Tools & Applications
 
-- **Kaiwen Speech** — lightweight Turkish speech-to-speech models for natural, low-latency, on-device conversation.
-- **Modular AI infrastructure** — reusable runtimes, tooling, and interfaces that fit together without unnecessary complexity.
+| Project | Focus |
+| --- | --- |
+| [Kaiwen Notify](https://github.com/ImtheKaiwen/kaiwen-notify) | Lightweight desktop notifications for AI coding agents. |
+| [PixelPath](https://github.com/ImtheKaiwen/pixelpath) | Local-first voxel-to-part planning for physical assembly and 3D printing. |
+| [Kaiwen Drop](https://github.com/ImtheKaiwen/kaiwen-drop) | Lightweight Windows utility for organizing and moving files. |
+| [Kaiwen Starter](https://github.com/ImtheKaiwen/kaiwen-starter) | Desktop workspace for project discovery and consistent project scaffolding. |
 
-**Working with:** Python · TypeScript · React · Electron · FastAPI · PyTorch
+## Research & Development
 
-[Explore more projects](https://github.com/ImtheKaiwen?tab=repositories)
+- **Kaiwen Speech** — research into lightweight, speech-native Turkish conversational models, targeting low latency and limited compute budgets.
+- **Modular AI systems** — reusable agent runtimes, persistent knowledge, and real-time communication infrastructure.
+
+## Technical Focus
+
+Python · Rust · TypeScript · PyTorch · FastAPI · React · Tauri · Electron
+
+[**Kaiwen Technologies**](https://github.com/kaiwen-technologies) · [All repositories](https://github.com/ImtheKaiwen?tab=repositories)
