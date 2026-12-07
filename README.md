@@ -1,35 +1,47 @@
 # Kerem Keskinoğlu
 
-**Software engineering student building AI systems, developer tools, and local-first applications.**
+**Software Engineering Student | AI Systems & Software Development**
 
-I work on AI infrastructure, backend systems, and desktop software, with a focus on modular architecture, practical developer experiences, and reliable engineering.
+I build AI infrastructure, developer tools, and local-first applications, with an emphasis on modular architecture, reliable engineering, and practical software. My work spans machine learning, backend systems, and desktop and mobile development.
 
-I'm building [**Kaiwen Technologies**](https://github.com/kaiwen-technologies), the organization where I'm consolidating my core projects and future product development.
+## Kaiwen Technologies
 
-## AI Infrastructure
+I'm the founder of [**Kaiwen Technologies**](https://github.com/kaiwen-technologies), an organization focused on building modular AI infrastructure and independent software products.
+
+I'm consolidating my core projects under the organization, where future development of the Kaiwen ecosystem will take place.
+
+## Current Work
+
+- **Kaiwen Speech** — researching and training lightweight, speech-native Turkish conversational models with a focus on low latency and limited compute resources.
+- [**Kaiwen Memory**](https://github.com/ImtheKaiwen/kaiwen-memory) — developing persistent, local-first, version-controlled knowledge infrastructure for AI agents.
+
+## Featured Projects
 
 | Project | Focus |
 | --- | --- |
 | [Kaiwen Agent](https://github.com/kaiwen-technologies/kaiwen-agent) | Provider-neutral agent runtime, integration tools, and UI protocols. |
-| [Kaiwen Memory](https://github.com/ImtheKaiwen/kaiwen-memory) | Local-first, version-controlled knowledge and memory infrastructure for AI agents. |
+| [Kaiwen Memory](https://github.com/ImtheKaiwen/kaiwen-memory) | Persistent memory and context infrastructure for AI agents. |
 | [Kaiwen Gateway](https://github.com/ImtheKaiwen/kaiwen-gateway) | Modular communication infrastructure for real-time AI applications. |
-
-## Developer Tools & Applications
-
-| Project | Focus |
-| --- | --- |
 | [Kaiwen Notify](https://github.com/ImtheKaiwen/kaiwen-notify) | Lightweight desktop notifications for AI coding agents. |
-| [PixelPath](https://github.com/ImtheKaiwen/pixelpath) | Local-first voxel-to-part planning for physical assembly and 3D printing. |
+| [PixelPath](https://github.com/ImtheKaiwen/pixelpath) | Voxel-to-part planning for physical assembly and 3D printing. |
 | [Kaiwen Drop](https://github.com/ImtheKaiwen/kaiwen-drop) | Lightweight Windows utility for organizing and moving files. |
-| [Kaiwen Starter](https://github.com/ImtheKaiwen/kaiwen-starter) | Desktop workspace for project discovery and consistent project scaffolding. |
 
-## Research & Development
+## Languages & Technologies
 
-- **Kaiwen Speech** — research into lightweight, speech-native Turkish conversational models, targeting low latency and limited compute budgets.
-- **Modular AI systems** — reusable agent runtimes, persistent knowledge, and real-time communication infrastructure.
+Languages and technologies I've worked with across my projects and coursework:
 
-## Technical Focus
+| Area | Technologies |
+| --- | --- |
+| Programming Languages | Python, Rust, TypeScript, JavaScript, C, C#, Java |
+| Web Development | HTML, CSS, React, Vite, Three.js |
+| Backend & APIs | FastAPI, Flask, Starlette, Node.js, REST APIs, WebSockets |
+| Mobile Development | React Native, Expo |
+| Desktop Development | Tauri, Electron |
+| AI & Machine Learning | PyTorch, Hugging Face, Transformers, NumPy, scikit-learn, ONNX |
+| Databases & Storage | SQLite, Redis |
+| Development & Deployment | Git, GitHub Actions, Docker, Docker Compose, Linux, Nginx |
+| Testing & Code Quality | pytest, Ruff, Pyright, ESLint |
 
-Python · Rust · TypeScript · PyTorch · FastAPI · React · Tauri · Electron
+## Connect
 
-[**Kaiwen Technologies**](https://github.com/kaiwen-technologies) · [All repositories](https://github.com/ImtheKaiwen?tab=repositories)
+[**Kaiwen Technologies**](https://github.com/kaiwen-technologies) · [Portfolio project](https://github.com/ImtheKaiwen/portfolio) · [All repositories](https://github.com/ImtheKaiwen?tab=repositories)
